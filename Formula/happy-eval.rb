@@ -1,28 +1,28 @@
 class HappyEval < Formula
   desc "Fast, dependency-free pure-Rust replacement for hap.py and rtg vcfeval"
   homepage "https://thomasvangurp.github.io/happy-eval-rs/"
-  version "0.2.4"
+  version "0.2.6"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/thomasvangurp/happy-eval-rs/releases/download/v#{version}/happy-eval-macos-aarch64.tar.gz"
-      sha256 "a06a17fe9964764f5e530ec69b771baf874d0e5cc9ce4a4a287b77f8069cae14"
+      sha256 "f5759f21aaf5d949cbf85de9d917b1d2832a3c7c770c1a77cca2e7abdc63498b"
     end
     on_intel do
       url "https://github.com/thomasvangurp/happy-eval-rs/releases/download/v#{version}/happy-eval-macos-x86_64.tar.gz"
-      sha256 "63a3ab02b822b837d7ec6647a87c24f1d2284125d1672de42e876c81a269ff0d"
+      sha256 "2f5331cdfb1d122fd5fca0f993768aaa1c857ea6f8b987e80943a9c4cba80839"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/thomasvangurp/happy-eval-rs/releases/download/v#{version}/happy-eval-linux-aarch64.tar.gz"
-      sha256 "a581bbc23f7c8fd826e6fdbdc37ddbca268f14dbb869a2297af1fdae0acfe728"
+      sha256 "7e0d3736f015c04707e01899528495a6cb4221b3b9dc198eb78187c52403db78"
     end
     on_intel do
       url "https://github.com/thomasvangurp/happy-eval-rs/releases/download/v#{version}/happy-eval-linux-x86_64.tar.gz"
-      sha256 "f8b081ff4bdade1d6c91d3467777fa0d7682f0d789c0c59d9c8787a02b6f4119"
+      sha256 "2e62790aa90b395e2f7480dda11300e1ce3b50309686a9296e55ff4d7e9d7bf0"
     end
   end
 
